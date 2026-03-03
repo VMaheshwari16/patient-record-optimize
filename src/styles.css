@@ -1,0 +1,206 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #f9fbfd);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+/* Top Section */
+.top-section {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Buttons */
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Primary button */
+.top-section button {
+  background-color: #2563eb;
+  color: white;
+}
+
+.top-section button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Summary Section */
+.summary {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Selected Patient Box */
+.selected {
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 6px solid #10b981;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+/* Individual Card */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #111827;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* Card Button */
+.card button {
+  margin-top: 10px;
+  width: 100%;
+  background-color: #10b981;
+  color: white;
+}
+
+.card button:hover {
+  background-color: #059669;
+}
+
+/* Highlight */
+.highlight {
+  background-color: #fde047;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Render Count */
+.render-count {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Scroll Button */
+.scroll-btn {
+  margin-top: 30px;
+  display: block;
+  margin-left: auto;
+  background-color: #111827;
+  color: white;
+}
+
+.scroll-btn:hover {
+  background-color: #374151;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  background-color: #111827;
+  color: white;
+}
+
+.pagination button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Selected Header */
+.selected-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Close Button */
+.close-btn {
+  background-color: #ef4444;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.close-btn:hover {
+  background-color: #dc2626;
+}
